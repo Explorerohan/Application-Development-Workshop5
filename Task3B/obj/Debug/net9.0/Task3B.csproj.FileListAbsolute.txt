@@ -1,0 +1,14 @@
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\bin\Debug\net9.0\Task3B.exe
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\bin\Debug\net9.0\Task3B.deps.json
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\bin\Debug\net9.0\Task3B.runtimeconfig.json
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\bin\Debug\net9.0\Task3B.dll
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\bin\Debug\net9.0\Task3B.pdb
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.AssemblyInfoInputs.cache
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.AssemblyInfo.cs
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.csproj.CoreCompileInputs.cache
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.dll
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\refint\Task3B.dll
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.pdb
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\Task3B.genruntimeconfig.cache
+C:\Users\rohan\OneDrive\Documents\IIC - LAST YEAR\Application Develoment\Application Development - Workshop5\Task3B\obj\Debug\net9.0\ref\Task3B.dll

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE2DE9C-E594-480E-8A04-6C5D15C893AD}|Task5\\Task5.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\application development - workshop5\\task5\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE2DE9C-E594-480E-8A04-6C5D15C893AD}|Task5\\Task5.csproj|solutionrelative:task5\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE2DE9C-E594-480E-8A04-6C5D15C893AD}|Task5\\Task5.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\application development - workshop5\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE2DE9C-E594-480E-8A04-6C5D15C893AD}|Task5\\Task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9CC65B-43F2-422E-BAF9-6BAB7BE950AF}|Task1\\Task1.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\application development - workshop5\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9CC65B-43F2-422E-BAF9-6BAB7BE950AF}|Task1\\Task1.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task5\\Program.cs",
+              "RelativeDocumentMoniker": "Task5\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task5\\Program.cs",
+              "RelativeToolTip": "Task5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:49:40.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ElectronicDevice.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task5\\ElectronicDevice.cs",
+              "RelativeDocumentMoniker": "Task5\\ElectronicDevice.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task5\\ElectronicDevice.cs",
+              "RelativeToolTip": "Task5\\ElectronicDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:48:14.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task1\\Program.cs",
+              "RelativeDocumentMoniker": "Task1\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\Application Development - Workshop5\\Task1\\Program.cs",
+              "RelativeToolTip": "Task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:39:19.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
